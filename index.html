@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martín A. Gorosito · Explainable ML for health data</title>
+<meta name="description" content="Data scientist, biomedical engineer and PhD candidate (OsloMet AI Lab). Explainable machine learning for health and registry data.">
+<meta property="og:title" content="Martín A. Gorosito">
+<meta property="og:description" content="Explainable machine learning for health and registry data: publications, code and projects.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f1b2d'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%233fc1b0' font-family='Segoe UI,Arial'>MG</text></svg>">
+<style>
+:root{--bg:#fff;--fg:#14202e;--muted:#5b6b7c;--line:#e3e8ee;--accent:#0f8f80;--card:#f6f8fa}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1b2d;--fg:#eef2f6;--muted:#9fb0c3;--line:#22344c;--accent:#3fc1b0;--card:#14243a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 24px 72px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 .3rem}
+h2{font-size:1.15rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:2.6rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+.lead{font-size:1.1rem;color:var(--muted);margin:.2rem 0 1.2rem}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.links a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;color:var(--fg);font-size:.92rem}
+.links a:hover{border-color:var(--accent);text-decoration:none}
+ul.pubs{list-style:none;padding:0;margin:0}
+ul.pubs li{padding:.75rem 0;border-bottom:1px solid var(--line)}
+.title{font-weight:600}.meta{color:var(--muted);font-size:.93rem}
+.tag{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:0 .45rem;margin-left:.35rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{font-size:1rem;margin:0 0 .35rem}.card p{margin:0;color:var(--muted);font-size:.92rem}
+footer{color:var(--muted);font-size:.85rem;margin-top:3rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Martín A. Gorosito</h1>
+<p class="lead">Data scientist and biomedical engineer · PhD candidate in Engineering Sciences, Oslo Metropolitan University (Artificial Intelligence Lab)</p>
+<p>I work on <strong>explainable machine learning for large health and registry data</strong>: survival models, interpretable classifiers such as Tsetlin Machines, and methods to check whether model explanations can be trusted. My PhD thesis (in progress) is <em>From adolescent pain and psychological distress to work disability: explainable AI for predicting adulthood outcomes</em>. I now build survival and risk models, data-quality pipelines and privacy-safe data access for lending and public-sector data.</p>
+<ul class="links">
+<li><a href="https://scholar.google.com/citations?user=zNBXs8gAAAAJ">Google Scholar</a></li>
+<li><a href="https://orcid.org/0009-0000-1613-7253">ORCID</a></li>
+<li><a href="https://github.com/martingorosito">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/martin-gorosito/">LinkedIn</a></li>
+<li><a href="https://huggingface.co/spaces/martingorosito/aidspine_hdsurgery_calculator">Surgery outcome calculator</a></li>
+</ul>
+
+<h2>Publications</h2>
+<ul class="pubs">
+<li><span class="title">Exploring risk factors for long-term sickness absence during emerging adulthood: continuous and discrete time models using Young-HUNT data on psychological distress and chronic pain</span><br><span class="meta"><strong>Gorosito MA</strong>, Yazidi A, Hermansen Å, Berg B, Øiestad BE, Grotle M, Richardsen KR, Haugerud H. <em>International Journal of Medical Informatics</em> 219:106551, 2026.</span> <a class="tag" href="https://doi.org/10.1016/j.ijmedinf.2026.106551">paper</a><a class="tag" href="https://github.com/martingorosito/ltsa-continuous-discrete-survival">code</a></li>
+<li><span class="title">Generalisable prediction models for outcomes after lumbar spinal stenosis surgery: a model development and external validation study</span><br><span class="meta">Berg B, Abbott A, Hedevik H, <strong>Gorosito MA</strong>, et al. <em>eClinicalMedicine</em> 96:103989, 2026.</span> <a class="tag" href="https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00237-3/fulltext">paper</a></li>
+<li><span class="title">Disability pension during emerging adulthood: insights from the Young-HUNT study on psychological distress, chronic pain, and policy reform</span><br><span class="meta"><strong>Gorosito MA</strong>, Berg B, Yazidi A, Øiestad BE, Hermansen Å, Grotle M, Richardsen KR, Haugerud H. <em>International Journal of Medical Informatics</em> 207:106216, 2026.</span> <a class="tag" href="https://doi.org/10.1016/j.ijmedinf.2025.106216">paper</a><a class="tag" href="https://github.com/martingorosito/disability-pension-survival-ml">code</a></li>
+<li><span class="title">Chronic pain, psychological distress, and their co-occurrence in Norwegian young adults: insights from machine learning and explainable AI</span><br><span class="meta"><strong>Gorosito MA</strong>, Haugerud H, Berg B, Yazidi A, Øiestad BE, Sivertsen B, Grotle M, Rønn Richardsen K. <em>International Journal of Medical Informatics</em> 205:106108, 2026.</span> <a class="tag" href="https://doi.org/10.1016/j.ijmedinf.2025.106108">paper</a><a class="tag" href="https://github.com/martingorosito/chronic-pain-distress-xai">code</a></li>
+<li><span class="title">Multi-criteria evaluation of explainable AI in health research: application to pain and psychological distress in young adults</span><br><span class="meta"><strong>Gorosito MA</strong>, Yazidi A, Berg B, Øiestad BE, Sivertsen B, Richardsen KR, Grotle M, Haugerud H. <em>BMC Medical Informatics and Decision Making</em>, accepted.</span> <a class="tag" href="https://github.com/martingorosito/xai-multicriteria-evaluation">code</a></li>
+<li><span class="title">External validation of a prediction model for disability and pain after lumbar disc herniation surgery: a prospective international registry-based cohort study</span><br><span class="meta">Abbott A, Pedersen CF, Hedevik H, Parai C, <strong>Gorosito MA</strong>, et al. <em>Acta Orthopaedica</em> 96:512–520, 2025.</span> <a class="tag" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232440/">paper</a></li>
+<li><span class="title">Precision medicine for student health: insights from Tsetlin Machines into chronic pain and psychological distress</span><br><span class="meta"><strong>Gorosito MA</strong>, Yazidi A, Sivertsen B, Haugerud H. In: <em>Explainable Artificial Intelligence (xAI 2024)</em>, Springer CCIS 2156, pp. 42–65, 2024.</span> <a class="tag" href="https://doi.org/10.1007/978-3-031-63803-9_3">paper</a><a class="tag" href="https://github.com/martingorosito/tsetlin-pain-distress">code</a></li>
+<li><span class="title">Machine learning models for predicting disability and pain following lumbar disc herniation surgery</span><br><span class="meta">Berg B, <strong>Gorosito MA</strong>, Fjeld O, Haugerud H, Storheim K, Solberg TK, Grotle M. <em>JAMA Network Open</em> 7(2):e2355024, 2024.</span> <a class="tag" href="https://doi.org/10.1001/jamanetworkopen.2023.55024">paper</a><a class="tag" href="https://huggingface.co/spaces/martingorosito/aidspine_hdsurgery_calculator">calculator</a><a class="tag" href="https://github.com/martingorosito/aidspine-lumbar-disc-surgery-prediction">repo</a></li>
+</ul>
+
+<h2>Theses and projects</h2>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/martingorosito/msc-thesis-lrp-feature-detection">M.Sc. thesis (2022)</a></h3><p>Does a more accurate CNN see the right features? Layer-wise relevance propagation and evolutionary pruning on a geometric-shape test bed. Hochschule Rhein-Waal.</p></div>
+<div class="card"><h3><a href="https://github.com/martingorosito/armyo-myo-controlled-prosthesis">ARMYO (2017)</a></h3><p>A 3D-printed prosthetic hand controlled by an EMG armband. B.Sc. Biomedical Engineering project, UNC. First place, SABI 2017 student category; INNOVAR 2018.</p></div>
+<div class="card"><h3><a href="https://github.com/martingorosito/lrp-brain-mri-vs-covid-ct">LRP on brain MRI and COVID-19 CT</a></h3><p>Where do fine-tuned VGG16 models look? Relevance maps for two medical imaging tasks.</p></div>
+<div class="card"><h3><a href="https://github.com/martingorosito/evolutionary-pruning-after-prune-training">Evolutionary pruning</a></h3><p>Three after-prune training strategies on six UCI datasets, compared with the 5×2 cv F test.</p></div>
+<div class="card"><h3><a href="https://github.com/martingorosito/low-back-pain-classification">Low back pain classification</a></h3><p>Classical ML and neural networks on spinal measurements, with repeated cross-validation and SHAP.</p></div>
+</div>
+
+<h2>Talks and awards</h2>
+<ul class="pubs">
+<li><span class="title">Top Poster Presentation</span> <span class="meta">· Scandinavian Association for the Study of Pain (SASP), 2024</span></li>
+<li><span class="title">2nd World Conference on Explainable AI (xAI 2024)</span> <span class="meta">· presented the Tsetlin Machine paper</span></li>
+<li><span class="title">First place, student category</span> <span class="meta">· XXI Argentine Congress of Bioengineering (SABI), 2017, for ARMYO</span></li>
+<li><span class="title">TEDx Universidad Católica de Córdoba</span> <span class="meta">· “En los zapatos del otro”, 2017</span></li>
+</ul>
+
+<footer>Short links: <a href="/scholar/">/scholar</a> · <a href="/orcid/">/orcid</a> · <a href="/calculator/">/calculator</a> · <a href="/github/">/github</a> · <a href="/linkedin/">/linkedin</a></footer>
+</main>
+</body>
+</html>
